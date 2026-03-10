@@ -5,3 +5,5 @@
 print("CICD Training")
 
 # This is the third line added 
+
+# This is the line added from new branch for conflict
